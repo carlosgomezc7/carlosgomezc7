@@ -120,7 +120,7 @@ A company intranet that installs where the client wants it: on their own server 
 
 <a href="https://github.com/carlosgomezc7/vision"><img src="assets/project-vision.svg" alt="VISION, open source AI project: MCP server with 16 tools that guides AI agents through building client websites. Python, FastMCP, SQLite FTS5, agents and skills." width="100%" /></a>
 
-**[github.com/carlosgomezc7/vision](https://github.com/carlosgomezc7/vision)** · A FastMCP server that gives AI agents a structured workflow for client websites: client intake and readiness scoring, W3C design tokens, WCAG contrast checks, DNS and go-live audits, and a searchable project memory in SQLite FTS5. Packaged with Docker and covered by tests.
+**[github.com/carlosgomezc7/vision](https://github.com/carlosgomezc7/vision)** · A FastMCP server that gives AI agents a structured workflow for client websites: client intake and readiness scoring, W3C design tokens, WCAG contrast checks, DNS and go-live audits, and a searchable project memory in SQLite FTS5. 49 tests that run offline, CI on every push, Docker image and MIT license. Running it against my own production site caught a real soft-404 bug.
 
 ## Everything I've built
 
