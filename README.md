@@ -1,58 +1,113 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Carlos Gómez — IT Infrastructure, Automation, and Backend Development. Building toward a career in DevOps." width="100%" />
+  <img src="assets/banner.svg" alt="Carlos Gómez, Software Development Engineer: I build software that connects, automates and protects operations. Seven years in IT infrastructure, now shipping with AI." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carlosgomezc7/">LinkedIn</a> ·
-  <a href="https://github.com/carlosgomezc7?tab=repositories">Explore my repositories</a>
+  <a href="https://www.linkedin.com/in/carlosgomezc7/"><img src="https://img.shields.io/badge/LinkedIn-carlosgomezc7-005AD6?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Tijuana,_BC-0B1F3B?style=flat-square&logo=googlemaps&logoColor=00D4FF" alt="Tijuana, Baja California" />
+  <img src="https://img.shields.io/badge/Español-native-0B1F3B?style=flat-square" alt="Spanish, native" />
+  <img src="https://img.shields.io/badge/English-B1-0B1F3B?style=flat-square" alt="English, B1" />
 </p>
 
-## About Me
+## About
 
-I'm Carlos Gómez, an IT professional based in Tijuana, Mexico, with hands-on experience in network administration, Windows Server environments, storage systems, and technical support.
+I've spent seven years designing, running and supporting IT infrastructure: LAN networks, Windows Server and Active Directory, NAS backups and virtualization, across multiple sites. Today I combine that background with software development and AI: I build backend services, websites and automations, and I integrate agents, language models and MCP servers into real workflows.
 
-My background includes deploying IT infrastructure, managing backup solutions, and coordinating preventive maintenance for more than 200 workstations. I have also coordinated technical support and helped users adopt business software.
+I'm studying **Software Development Engineering at CESUN University** (5th of 9 terms, graduating in 2028).
 
-I'm building on this experience to pursue a career in **DevOps**, with a focus on **backend development, automation, and reliable deployment workflows**. I'm currently studying Software Development Engineering at CESUN University.
+### How I work
 
-## Technical Skills
+- **Spec first.** I write down what "done" means before any code exists.
+- **Checks on every change.** Type checking, builds and tests run before anything is called finished.
+- **Security by default.** Signed sessions, rate limiting, secrets out of the repo, least privilege.
+- **AI drafts, I own the result.** Agents speed up the typing; I review and understand every design decision and every line that ships.
 
-| Area | Experience and knowledge |
+## Experience
+
+<p align="center">
+  <img src="assets/experience.svg" alt="Experience 2019 to 2026: Samsung Research Tijuana, Backend Support Engineer (2026); Gleco Medical, IT Support Engineer (2024 to 2026); LIMAC, Technical Support Coordinator (2023 to 2024); Arsalab, IT Support (2019 to 2022)." width="100%" />
+</p>
+
+<details>
+<summary><b>Details</b></summary>
+<br />
+
+**Backend Support Engineer · Samsung Research Tijuana** · Jun 2026 – Nov 2026
+- Resolved 100–120 level 2 tickets a month on the Samsung VXT cloud platform, in both cloud and on-premise environments.
+- Deployed and operated services with containers on Linux.
+- Ran QA on new releases before they shipped.
+
+**IT Support Engineer · Gleco Medical** · Aug 2024 – May 2026
+- Designed and built a complete site from zero: routers, switches (Ruijie, Ubiquiti), access points (Huawei, Ubiquiti), and Windows and Linux servers.
+- Administered Windows Server: accounts, permissions and GPO.
+- Set up the NAS + RAID backup strategy protecting 10 TB of data.
+- Supported 500+ users across 30 medical units in several cities and two branches in Tijuana.
+- Built data reports with Zoho Analytics and Power BI.
+
+**Technical Support Coordinator · LIMAC** · Feb 2023 – Jul 2024
+- Coordinated a team of 4 support technicians and ran the ticketing system.
+- Installed, configured and updated operating systems and CONTPAQi (Accounting, Payroll, Commercial).
+
+**IT Support · Arsalab** · Sep 2019 – Dec 2022
+- Owned IT operations: workstations, printers, local network and internal systems.
+- Managed inventory, maintenance records and vendor negotiations.
+
+</details>
+
+## Featured projects
+
+Four projects in active development: two for real clients and two open source. Each one will get a case study covering its architecture, the trade-offs and how it is tested.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/project-don-enciso.svg" alt="01 Don Enciso, client web project, in progress: private press-kit site for a music artist with access control and signed sessions. Astro 5, Cloudflare Workers, Durable Objects, TypeScript." width="100%" /></td>
+    <td width="50%"><img src="assets/project-nucleo-jewelry.svg" alt="02 Núcleo Jewelry, client e-commerce project, in progress: bilingual catalog for a jewelry brand with an interactive 360° viewer. Astro 5, Tailwind v4, i18n, Cloudflare Pages." width="100%" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/project-mcp-server.svg" alt="03 MCP Server, open source AI project, in progress: a small, well-tested Model Context Protocol server. Python, FastMCP, Pydantic v2, pytest." width="100%" /></td>
+    <td width="50%"><img src="assets/project-ai-agents.svg" alt="04 Multi-Agent System, open source AI project, in progress: specialized AI agents that split a real task and check each other's work. Python, Claude API, tool use, evals." width="100%" /></td>
+  </tr>
+</table>
+
+### Earlier work
+
+| Project | What it shows |
 | :--- | :--- |
-| Networking | Routers, switches, wireless access points, structured cabling, DNS, and DHCP |
-| Systems | Windows Server, Active Directory, Group Policy, and Hyper-V |
-| Storage and Recovery | NAS administration, RAID, VPN connectivity, and backup solutions |
-| Cloud | AWS EC2, VPC, and S3 |
-| Development | Python, C#, Java, JavaScript, HTML, and CSS |
-| Data and Version Control | SQL Server and Git |
+| [VISION](https://github.com/carlosgomezc7/vision) | Python MCP server with SQLite storage, Docker packaging and GitHub Actions. |
+| [AWS deploy: EC2 + VPC](https://github.com/carlosgomezc7/aws-deploy-ec2-vpc) | Documented web deployment on AWS EC2, VPC and S3. |
+| [Directory API CI/CD](https://github.com/carlosgomezc7/directory-api-cicd) | Automated CI/CD pipeline for an internal directory API. |
 
-## Featured Projects
+## Skills
 
-### [AWS Infrastructure and Web Deployment](https://github.com/carlosgomezc7/aws-deploy-ec2-vpc)
+| Area | Tools and knowledge |
+| :--- | :--- |
+| **AI** | Claude Code, skills and automations · Claude, Gemini, ChatGPT · MCP servers (Python / FastMCP, Cloudflare) · VS Code, Antigravity |
+| **Development** | Web and backend · Python · TypeScript · SQL Server · software testing · Git |
+| **Cloud and containers** | AWS (EC2, S3) · Docker · Linux · Cloudflare Workers and Pages |
+| **Infrastructure and networks** | LAN, TCP/IP · routers, switches and APs (Ruijie, Ubiquiti, Huawei) · structured cabling · VPN · CCTV |
+| **Servers** | Windows Server (Active Directory, GPO, DHCP/DNS) · Linux · Hyper-V |
+| **NAS and backups** | RAID · data recovery · Synology, Ugreen, QNAP |
+| **Data** | Power BI · Zoho Analytics |
 
-A documented web deployment using AWS EC2, VPC, and S3. This project connects my networking background with cloud infrastructure, routing, and deployment practices.
+## Education
 
-**Focus:** Cloud infrastructure · Networking · Deployment documentation
+- **CESUN University**, B.Eng. in Software Development (in progress: 5th of 9 terms, expected 2028)
+- **Instituto Tecnológico de Tijuana**, Computer Engineering (partial studies, 2018–2022)
 
-### [VISION — MCP Server](https://github.com/carlosgomezc7/vision)
+<details>
+<summary><b>🇲🇽 En español</b></summary>
+<br />
 
-A Python project whose documentation describes an MCP server, SQLite-based storage, Docker packaging, and GitHub Actions workflows. It brings together software development, automation, and operational tooling.
+Soy **Carlos Alberto Gómez Cisneros**, de Tijuana. Llevo 7 años diseñando e implementando infraestructura de TI: redes LAN, Windows Server y Active Directory, NAS y respaldos, virtualización y soporte técnico multisede (más de 500 usuarios en 30 unidades médicas).
 
-**Focus:** Python · Automation · Containers · Workflow integration
+Hoy uno esa experiencia con el desarrollo de software y la IA: construyo servicios backend, sitios web y automatizaciones, e integro agentes, modelos de lenguaje y servidores MCP en flujos de trabajo reales. Estudio **Ingeniería en Desarrollo de Software en CESUN**.
 
-## Current Learning Focus
+La IA escribe borradores; las decisiones y la revisión de cada línea que se publica son mías.
 
-I'm focusing my development on the connection between applications and the infrastructure that runs them:
+¿Tienes un proyecto web o quieres automatizar algo en tu empresa? Escríbeme por [LinkedIn](https://www.linkedin.com/in/carlosgomezc7/).
 
-- **Backend development:** API design, databases, testing, and maintainable services.
-- **Automation:** Repeatable workflows that reduce manual operational work.
-- **DevOps:** Continuous integration, deployment practices, containers, and observability.
-- **Cloud operations:** Reliable infrastructure, backup strategies, and recovery procedures.
+</details>
 
-My goal is to build services that are straightforward to deploy, operate, and maintain, supported by clear documentation and practical evidence.
+---
 
-## Connect With Me
-
-I'm interested in opportunities and collaborations that bring together infrastructure, backend development, and DevOps.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/carlosgomezc7/)
+<p align="center"><sub>Open to roles and collaborations in software engineering, AI tooling and IT infrastructure.</sub></p>
