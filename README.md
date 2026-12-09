@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Carlos Gómez, Software Development Engineer: I build software that connects, automates and protects operations. Seven years in IT infrastructure, now shipping with AI." width="100%" />
+  <img src="assets/banner.svg" alt="Carlos Gómez, Software Developer (junior to mid level): I build software from scratch to deployment, with LLMs, agents and MCP. Backend, cloud and AI tooling, built and shipped end to end." width="100%" />
 </p>
 
 <p align="center">
@@ -11,16 +11,25 @@
 
 ## About
 
-I've spent seven years designing, running and supporting IT infrastructure: LAN networks, Windows Server and Active Directory, NAS backups and virtualization, across multiple sites. Today I combine that background with software development and AI: I build backend services, websites and automations, and I integrate agents, language models and MCP servers into real workflows.
+I'm a junior-to-mid level software developer who builds things from scratch and takes them all the way to deployment: backend services, websites, CLI tooling and AI integrations (LLMs, agents, skills and MCP servers), shipped on AWS and Cloudflare.
 
-I'm studying **Software Development Engineering at CESUN University** (5th of 9 terms, graduating in 2028).
+Before this I spent seven years in IT infrastructure (networks, Windows and Linux servers, backups, multi-site support), so I design with production in mind: where the code runs, how it fails and who maintains it. I'm currently completing a software engineering degree at CESUN University.
 
 ### How I work
 
 - **Spec first.** I write down what "done" means before any code exists.
 - **Checks on every change.** Type checking, builds and tests run before anything is called finished.
 - **Security by default.** Signed sessions, rate limiting, secrets out of the repo, least privilege.
-- **AI drafts, I own the result.** Agents speed up the typing; I review and understand every design decision and every line that ships.
+- **AI drafts, I own the result.** LLMs and agents speed up the typing; I review and understand every design decision and every line that ships.
+
+## From scratch to deployment
+
+| Stage | What I do |
+| :--- | :--- |
+| **Build** | Backend services and websites in Python and TypeScript, with typed models and tests. |
+| **Ship** | Deploy to AWS and Cloudflare from the CLI, with GitHub Actions for CI/CD. |
+| **Run** | Linux, containers, secrets management, rate limiting and backups. |
+| **Automate** | LLM agents, skills and MCP servers that plug AI into real workflows. |
 
 ## Experience
 
@@ -60,12 +69,12 @@ Four projects in active development: two for real clients and two open source. E
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/project-don-enciso.svg" alt="01 Don Enciso, client web project, in progress: private press-kit site for a music artist with access control and signed sessions. Astro 5, Cloudflare Workers, Durable Objects, TypeScript." width="100%" /></td>
-    <td width="50%"><img src="assets/project-nucleo-jewelry.svg" alt="02 Núcleo Jewelry, client e-commerce project, in progress: bilingual catalog for a jewelry brand with an interactive 360° viewer. Astro 5, Tailwind v4, i18n, Cloudflare Pages." width="100%" /></td>
+    <td width="50%"><img src="assets/project-don-enciso.svg" alt="01 Don Enciso, client web project, in progress: private press-kit site for a music artist with access control and signed sessions. Cloudflare Workers, Durable Objects, TypeScript, Wrangler CLI." width="100%" /></td>
+    <td width="50%"><img src="assets/project-nucleo-jewelry.svg" alt="02 Núcleo Jewelry, client e-commerce project, in progress: bilingual catalog for a jewelry brand with an interactive 360° viewer. Cloudflare Pages, Tailwind v4, i18n, TypeScript." width="100%" /></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/project-mcp-server.svg" alt="03 MCP Server, open source AI project, in progress: a small, well-tested Model Context Protocol server. Python, FastMCP, Pydantic v2, pytest." width="100%" /></td>
-    <td width="50%"><img src="assets/project-ai-agents.svg" alt="04 Multi-Agent System, open source AI project, in progress: specialized AI agents that split a real task and check each other's work. Python, Claude API, tool use, evals." width="100%" /></td>
+    <td width="50%"><img src="assets/project-mcp-server.svg" alt="03 MCP Server, open source AI project, in progress: a small, well-tested Model Context Protocol server. Python, FastMCP, skills, pytest." width="100%" /></td>
+    <td width="50%"><img src="assets/project-ai-agents.svg" alt="04 Multi-Agent System, open source AI project, in progress: specialized AI agents that split a real task and check each other's work. Python, LLM APIs, agents, evals." width="100%" /></td>
   </tr>
 </table>
 
@@ -81,26 +90,21 @@ Four projects in active development: two for real clients and two open source. E
 
 | Area | Tools and knowledge |
 | :--- | :--- |
-| **AI** | Claude Code, skills and automations · Claude, Gemini, ChatGPT · MCP servers (Python / FastMCP, Cloudflare) · VS Code, Antigravity |
-| **Development** | Web and backend · Python · TypeScript · SQL Server · software testing · Git |
-| **Cloud and containers** | AWS (EC2, S3) · Docker · Linux · Cloudflare Workers and Pages |
+| **Development** | Backend and web · Python · TypeScript · SQL Server · software testing · Git |
+| **AI** | LLMs · agents · skills · MCP servers (Python / FastMCP, Cloudflare) · VS Code, Antigravity |
+| **Cloud and deploy** | AWS (EC2, S3) · Cloudflare Workers and Pages · CLI tooling · Linux · Docker · GitHub Actions |
 | **Infrastructure and networks** | LAN, TCP/IP · routers, switches and APs (Ruijie, Ubiquiti, Huawei) · structured cabling · VPN · CCTV |
 | **Servers** | Windows Server (Active Directory, GPO, DHCP/DNS) · Linux · Hyper-V |
 | **NAS and backups** | RAID · data recovery · Synology, Ugreen, QNAP |
 | **Data** | Power BI · Zoho Analytics |
 
-## Education
-
-- **CESUN University**, B.Eng. in Software Development (in progress: 5th of 9 terms, expected 2028)
-- **Instituto Tecnológico de Tijuana**, Computer Engineering (partial studies, 2018–2022)
-
 <details>
 <summary><b>🇲🇽 En español</b></summary>
 <br />
 
-Soy **Carlos Alberto Gómez Cisneros**, de Tijuana. Llevo 7 años diseñando e implementando infraestructura de TI: redes LAN, Windows Server y Active Directory, NAS y respaldos, virtualización y soporte técnico multisede (más de 500 usuarios en 30 unidades médicas).
+Soy **Carlos Alberto Gómez Cisneros**, de Tijuana. Soy desarrollador de software de nivel junior a medio: construyo cosas desde cero y las llevo hasta el despliegue (backend, sitios web, herramientas de CLI e integraciones de IA con LLMs, agentes, skills y servidores MCP) en AWS y Cloudflare.
 
-Hoy uno esa experiencia con el desarrollo de software y la IA: construyo servicios backend, sitios web y automatizaciones, e integro agentes, modelos de lenguaje y servidores MCP en flujos de trabajo reales. Estudio **Ingeniería en Desarrollo de Software en CESUN**.
+Antes pasé 7 años en infraestructura de TI (redes, servidores Windows y Linux, respaldos y soporte multisede), así que diseño pensando en producción. Actualmente termino la ingeniería en desarrollo de software en CESUN.
 
 La IA escribe borradores; las decisiones y la revisión de cada línea que se publica son mías.
 
