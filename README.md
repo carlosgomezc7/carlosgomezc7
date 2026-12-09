@@ -27,7 +27,7 @@ Before this I spent seven years in IT infrastructure (networks, Windows and Linu
 | Stage | What I do |
 | :--- | :--- |
 | **Build** | Backend services and websites in Python and TypeScript, with typed models and tests. |
-| **Ship** | Deploy to AWS and Cloudflare from the CLI, with GitHub Actions for CI/CD. |
+| **Ship** | Deploy to AWS and Cloudflare from the CLI, with automated CI/CD pipelines. |
 | **Run** | Linux, containers, secrets management, rate limiting and backups. |
 | **Automate** | LLM agents, skills and MCP servers that plug AI into real workflows. |
 
@@ -82,7 +82,7 @@ Four projects in active development: two for real clients and two open source. E
 
 | Project | What it shows |
 | :--- | :--- |
-| [VISION](https://github.com/carlosgomezc7/vision) | Python MCP server with SQLite storage, Docker packaging and GitHub Actions. |
+| [VISION](https://github.com/carlosgomezc7/vision) | Python MCP server with SQLite storage, Docker packaging and CI/CD workflows. |
 | [AWS deploy: EC2 + VPC](https://github.com/carlosgomezc7/aws-deploy-ec2-vpc) | Documented web deployment on AWS EC2, VPC and S3. |
 | [Directory API CI/CD](https://github.com/carlosgomezc7/directory-api-cicd) | Automated CI/CD pipeline for an internal directory API. |
 
@@ -92,7 +92,7 @@ Four projects in active development: two for real clients and two open source. E
 | :--- | :--- |
 | **Development** | Backend and web · Python · TypeScript · SQL Server · software testing · Git |
 | **AI** | LLMs · agents · skills · MCP servers (Python / FastMCP, Cloudflare) · VS Code, Antigravity |
-| **Cloud and deploy** | AWS (EC2, S3) · Cloudflare Workers and Pages · CLI tooling · Linux · Docker · GitHub Actions |
+| **Cloud and deploy** | AWS (EC2, S3) · Cloudflare Workers and Pages · CLI tooling · Linux · Docker · CI/CD |
 | **Infrastructure and networks** | LAN, TCP/IP · routers, switches and APs (Ruijie, Ubiquiti, Huawei) · structured cabling · VPN · CCTV |
 | **Servers** | Windows Server (Active Directory, GPO, DHCP/DNS) · Linux · Hyper-V |
 | **NAS and backups** | RAID · data recovery · Synology, Ugreen, QNAP |
