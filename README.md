@@ -65,26 +65,74 @@ Before this I spent seven years in IT infrastructure (networks, Windows and Linu
 
 ## Featured projects
 
-Four projects in active development: two for real clients and two open source. Each one will get a case study covering its architecture, the trade-offs and how it is tested.
+Built from scratch and deployed: two client sites in production, a product in beta and an open-source MCP server.
+
+### 01 · Don Enciso — live
+
+<img src="assets/project-don-enciso.svg" alt="Don Enciso, client web project, live: private press-kit site for a music artist with access control and signed sessions. Cloudflare Workers, Durable Objects, TypeScript, Wrangler CLI." width="100%" />
+
+**[donenciso.nextoneit.mx](https://donenciso.nextoneit.mx)** · Press kit for A&R, brands and venues. The whole site sits behind an access code: HMAC-signed session cookies, media served only through the Worker, and a Durable Object that enforces exact per-IP login limits (I replaced Cloudflare's approximate rate limiter after it let 39 of 40 attempts through in production).
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/project-don-enciso.svg" alt="01 Don Enciso, client web project, in progress: private press-kit site for a music artist with access control and signed sessions. Cloudflare Workers, Durable Objects, TypeScript, Wrangler CLI." width="100%" /></td>
-    <td width="50%"><img src="assets/project-nucleo-jewelry.svg" alt="02 Núcleo Jewelry, client e-commerce project, in progress: bilingual catalog for a jewelry brand with an interactive 360° viewer. Cloudflare Pages, Tailwind v4, i18n, TypeScript." width="100%" /></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-access.jpg"><img src="assets/gallery/don-enciso-access.jpg" alt="Don Enciso access screen: Bienvenido al inicio de una historia" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-home.jpg"><img src="assets/gallery/don-enciso-home.jpg" alt="Don Enciso home with the artist portrait and logo" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/project-mcp-server.svg" alt="03 MCP Server, open source AI project, in progress: a small, well-tested Model Context Protocol server. Python, FastMCP, skills, pytest." width="100%" /></td>
-    <td width="50%"><img src="assets/project-ai-agents.svg" alt="04 Multi-Agent System, open source AI project, in progress: specialized AI agents that split a real task and check each other's work. Python, LLM APIs, agents, evals." width="100%" /></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-galeria.jpg"><img src="assets/gallery/don-enciso-galeria.jpg" alt="Don Enciso photo gallery section" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-lanzamientos.jpg"><img src="assets/gallery/don-enciso-lanzamientos.jpg" alt="Don Enciso releases section with single covers" width="100%" /></a></td>
   </tr>
 </table>
 
-### Earlier work
+### 02 · Núcleo Jewelry — live
 
-| Project | What it shows |
+<img src="assets/project-nucleo-jewelry.svg" alt="Núcleo Jewelry, client web project, live: bilingual site for a jewelry CAD studio with an interactive 360° viewer. Cloudflare Pages, Tailwind v4, i18n, TypeScript." width="100%" />
+
+**[nucleojewelry.com](https://nucleojewelry.com)** · Site for a studio that does jewelry CAD modeling, castable resin printing and master molds. Every design spins in 360° from its renders; the site detects the visitor's language and remembers the ES/EN choice.
+
+<table>
+  <tr>
+    <td width="50%"><a href="assets/gallery/nucleo-home.jpg"><img src="assets/gallery/nucleo-home.jpg" alt="Núcleo Jewelry home: Your design, built from the core, with the 360° ring viewer" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/nucleo-services.jpg"><img src="assets/gallery/nucleo-services.jpg" alt="Núcleo Jewelry services: CAD modeling, castable resin printing and master model molding" width="100%" /></a></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/gallery/nucleo-mobile.jpg" alt="Núcleo Jewelry on a phone, with bottom navigation and WhatsApp button" width="260" /></p>
+
+### 03 · Elevate intranet — beta, private code
+
+<img src="assets/project-elevate.svg" alt="Elevate, intranet product in beta with private code: announcements, directory, documents and approval workflows, on-premise or cloud. Next.js, Supabase with row level security, Docker, Electron." width="100%" />
+
+A company intranet that installs where the client wants it: on their own server with a guided Docker installer and daily backups, or in the cloud on a dedicated Supabase project. Announcements with read receipts, staff directory and org chart, versioned documents, configurable approval workflows, role-based permissions and a desktop app for Windows and Linux. Every change passes lint, type checks, tests, database tests and a production build. *The code is private; screenshots use sample data.*
+
+<table>
+  <tr>
+    <td width="50%"><a href="assets/gallery/elevate-dashboard.jpg"><img src="assets/gallery/elevate-dashboard.jpg" alt="Elevate dashboard with activity counters and recent announcements" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/elevate-directorio.jpg"><img src="assets/gallery/elevate-directorio.jpg" alt="Elevate staff directory with departments and roles" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="assets/gallery/elevate-comunicados.jpg"><img src="assets/gallery/elevate-comunicados.jpg" alt="Elevate announcements with versions and read confirmations" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/elevate-estructura_organizacional.jpg"><img src="assets/gallery/elevate-estructura_organizacional.jpg" alt="Elevate organizational structure" width="100%" /></a></td>
+  </tr>
+</table>
+
+### 04 · VISION — open source MCP server
+
+<a href="https://github.com/carlosgomezc7/vision"><img src="assets/project-vision.svg" alt="VISION, open source AI project: MCP server with 16 tools that guides AI agents through building client websites. Python, FastMCP, SQLite FTS5, agents and skills." width="100%" /></a>
+
+**[github.com/carlosgomezc7/vision](https://github.com/carlosgomezc7/vision)** · A FastMCP server that gives AI agents a structured workflow for client websites: client intake and readiness scoring, W3C design tokens, WCAG contrast checks, DNS and go-live audits, and a searchable project memory in SQLite FTS5. Packaged with Docker and covered by tests.
+
+## Everything I've built
+
+The code for these lives in private repositories; happy to walk through any of them.
+
+| Area | Projects |
 | :--- | :--- |
-| [VISION](https://github.com/carlosgomezc7/vision) | Python MCP server with SQLite storage, Docker packaging and CI/CD workflows. |
-| [AWS deploy: EC2 + VPC](https://github.com/carlosgomezc7/aws-deploy-ec2-vpc) | Documented web deployment on AWS EC2, VPC and S3. |
-| [Directory API CI/CD](https://github.com/carlosgomezc7/directory-api-cicd) | Automated CI/CD pipeline for an internal directory API. |
+| **Websites in production** | [Next One IT](https://nextoneit.mx) (IT services company) · [Power Ingeniería](https://powering.nextoneit.mx) (engineering firm) · CTI Soluciones (agency site) |
+| **AI and automation** | Content pipeline exposed over FastMCP (short-form video, subtitles, publishing) · J.A.R.V.I.S., a multi-repo project orchestrator CLI · English Teacher AI, a voice coach for IT professionals |
+| **Desktop and 3D** | M4G, a parametric jewelry CAD suite in C# / .NET: Rhino 8 plugin, Avalonia desktop app with a 3D viewer and STL export |
+| **Infrastructure and DevOps** | CI/CD pipeline for an internal directory API · AWS deployment with EC2, VPC and S3 · automated SQL Server backups |
+| **Computer science** | Data structures (stacks, queues, lists, order management) · search algorithms (flight search) · OOP in Java (vehicles, library system) · Tkinter learning platform with JSON persistence |
 
 ## Skills
 
