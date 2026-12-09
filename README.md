@@ -65,26 +65,9 @@ Before this I spent seven years in IT infrastructure (networks, Windows and Linu
 
 ## Featured projects
 
-Built from scratch and deployed: two client sites in production, a product in beta and an open-source MCP server.
+Built from scratch: a client site in production, a second one about to launch, a product in beta and an open-source MCP server.
 
-### 01 · Don Enciso — live
-
-<img src="assets/project-don-enciso.svg" alt="Don Enciso, client web project, live: private press-kit site for a music artist with access control and signed sessions. Cloudflare Workers, Durable Objects, TypeScript, Wrangler CLI." width="100%" />
-
-**[donenciso.nextoneit.mx](https://donenciso.nextoneit.mx)** · Press kit for A&R, brands and venues. The whole site sits behind an access code: HMAC-signed session cookies, media served only through the Worker, and a Durable Object that enforces exact per-IP login limits (I replaced Cloudflare's approximate rate limiter after it let 39 of 40 attempts through in production).
-
-<table>
-  <tr>
-    <td width="50%"><a href="assets/gallery/don-enciso-access.jpg"><img src="assets/gallery/don-enciso-access.jpg" alt="Don Enciso access screen: Bienvenido al inicio de una historia" width="100%" /></a></td>
-    <td width="50%"><a href="assets/gallery/don-enciso-home.jpg"><img src="assets/gallery/don-enciso-home.jpg" alt="Don Enciso home with the artist portrait and logo" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="assets/gallery/don-enciso-galeria.jpg"><img src="assets/gallery/don-enciso-galeria.jpg" alt="Don Enciso photo gallery section" width="100%" /></a></td>
-    <td width="50%"><a href="assets/gallery/don-enciso-lanzamientos.jpg"><img src="assets/gallery/don-enciso-lanzamientos.jpg" alt="Don Enciso releases section with single covers" width="100%" /></a></td>
-  </tr>
-</table>
-
-### 02 · Núcleo Jewelry — live
+### 01 · Núcleo Jewelry — live
 
 <img src="assets/project-nucleo-jewelry.svg" alt="Núcleo Jewelry, client web project, live: bilingual site for a jewelry CAD studio with an interactive 360° viewer. Cloudflare Pages, Tailwind v4, i18n, TypeScript." width="100%" />
 
@@ -98,6 +81,23 @@ Built from scratch and deployed: two client sites in production, a product in be
 </table>
 
 <p align="center"><img src="assets/gallery/nucleo-mobile.jpg" alt="Núcleo Jewelry on a phone, with bottom navigation and WhatsApp button" width="260" /></p>
+
+### 02 · Don Enciso — in progress
+
+<img src="assets/project-don-enciso.svg" alt="Don Enciso, client web project, in progress: private press-kit site for a music artist with access control and signed sessions. Cloudflare Workers, Durable Objects, TypeScript, Wrangler CLI." width="100%" />
+
+Press kit for A&R, brands and venues, moving to the artist's own domain. The whole site sits behind an access code: HMAC-signed session cookies, media served only through the Worker, and a Durable Object that enforces exact per-IP login limits (I replaced Cloudflare's approximate rate limiter after it let 39 of 40 attempts through in production).
+
+<table>
+  <tr>
+    <td width="50%"><a href="assets/gallery/don-enciso-access.jpg"><img src="assets/gallery/don-enciso-access.jpg" alt="Don Enciso access screen: Bienvenido al inicio de una historia" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-home.jpg"><img src="assets/gallery/don-enciso-home.jpg" alt="Don Enciso home with the artist portrait and logo" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="assets/gallery/don-enciso-galeria.jpg"><img src="assets/gallery/don-enciso-galeria.jpg" alt="Don Enciso photo gallery section" width="100%" /></a></td>
+    <td width="50%"><a href="assets/gallery/don-enciso-lanzamientos.jpg"><img src="assets/gallery/don-enciso-lanzamientos.jpg" alt="Don Enciso releases section with single covers" width="100%" /></a></td>
+  </tr>
+</table>
 
 ### 03 · Elevate intranet — beta, private code
 
